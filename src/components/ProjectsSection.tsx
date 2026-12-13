@@ -90,7 +90,13 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
           </div>
         </div>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <div
+          className={`mt-8 grid gap-5 ${
+            visibleProjects.length === 4 || visibleProjects.length === 2
+              ? "md:grid-cols-2"
+              : "md:grid-cols-3"
+          }`}
+        >
           <AnimatePresence mode="popLayout">
             {visibleProjects.map((project) => (
               <motion.article

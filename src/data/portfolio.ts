@@ -442,6 +442,57 @@ export const PROJECTS: ProjectItem[] = [
     links: [],
   },
   {
+    id: "sdui-labs",
+    title: {
+      en: "SDUI Labs",
+      ko: "SDUI Labs (Generative UI Playground)",
+    },
+    subtitle: {
+      en: "LLM-Driven Server-Driven UI (Generative UI) Playground for E-Commerce",
+      ko: "커머스 시나리오를 위한 LLM 기반 Server-Driven UI(Generative UI) 플레이그라운드",
+    },
+    category: "ax-llm",
+    period: "2026",
+    featured: true,
+    description: {
+      en: "Monorepo playground prototyping LLM-driven dynamic Server-Driven UI (Generative UI) with template-bound schemas and multi-turn conversational UI updates.",
+      ko: "LLM 추론과 Jinja2 템플릿 기반 JSON 스키마를 결합해 환각 없이 저지연으로 동적 UI를 렌더링하는 Server-Driven UI(Generative UI) 실험 환경입니다.",
+    },
+    longDescription: {
+      en: "SDUI Labs prototypes production-grade Generative UI for e-commerce scenarios: shopper context feeds an LLM with function calling to choose structured Jinja2-bound SDUI schemas rendered live in React alongside multi-turn conversational AI, cart abandonment interventions, and personalized ADK sessions.",
+      ko: "장바구니 이탈 방지, 자연어 비교 레이아웃 등 커머스 시나리오에서 사용자 컨텍스트와 대화 흐름에 따라 FastAPI 백엔드의 LLM Function Calling 및 Jinja2 템플릿 엔진이 동적 SDUI JSON 스키마를 생성하고, React 클라이언트가 실시간으로 UI를 갱신하는 아키텍처를 검증했습니다.",
+    },
+    highlights: [
+      {
+        en: "Template-based Generative UI (LLM + Jinja2) eliminating hallucinations with production-level latency",
+        ko: "LLM + Jinja2 템플릿 결합으로 환각을 억제하고 프로덕션 수준의 저지연 Generative UI 구현",
+      },
+      {
+        en: "Side-by-side multi-turn Conversational AI + live Server-Driven UI updates",
+        ko: "멀티턴 대화형 AI 응답과 실시간 SDUI 화면 갱신이 결합된 인터랙티브 UX",
+      },
+      {
+        en: "Context-aware e-commerce scenarios & personalized ADK session profiling",
+        ko: "장바구니 이탈 방지·비교 레이아웃 및 ADK 세션 기반 사용자 개인화 지원",
+      },
+    ],
+    techStack: [
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "OpenAI Function Calling",
+      "Jinja2",
+      "Docker",
+    ],
+    links: [
+      {
+        label: { en: "GitHub", ko: "GitHub" },
+        url: "https://github.com/simjaecheol/sdui-labs",
+        type: "github",
+      },
+    ],
+  },
+  {
     id: "all-about-llm",
     title: {
       en: "All About LLM",
